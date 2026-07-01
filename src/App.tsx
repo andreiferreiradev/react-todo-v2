@@ -8,7 +8,7 @@ function App() {
   console.log("tasks:", tasks);
 
   return (
-    <div className="h-screen overflow-hidden flex justify-center">
+    <div  className="h-screen overflow-hidden flex justify-center bg-[#1F1F1F] text-white">
       <div className="mt-12 w-150 h-[500px] flex flex-col border border-amber-500">
         <div className="flex justify-center border border-amber-700">
           <InputTask onTaskCreated={loadTasks} />
